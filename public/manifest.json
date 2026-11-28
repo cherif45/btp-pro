@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "BTP PRO — Gestion de Chantiers",
+  "short_name": "BTP PRO",
+  "description": "SaaS intelligent de gestion de construction immobilière et de chantiers BTP (FCFA / XOF).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

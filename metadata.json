@@ -1,0 +1,6 @@
+{
+  "name": "BTP PRO — Gestion de Chantiers & Construction",
+  "description": "Plateforme SaaS intelligente de gestion de construction immobilière, suivi de chantiers BTP, stocks de matériaux, budgets FCFA et assistante IA NIA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
